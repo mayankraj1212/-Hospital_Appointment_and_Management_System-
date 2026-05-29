@@ -1,0 +1,67 @@
+2026-05-29 09:52:15 [main] INFO  c.c.h.a.AppointmentSchedulingModuleApplication - Starting AppointmentSchedulingModuleApplication using Java 21.0.10 with PID 6100 (C:\Users\2486078\Downloads\hams-platform-integrated1\hams-platform-integrated\appointment-scheduling-service\target\classes started by 2486078 in C:\Users\2486078\Downloads\hams-platform-integrated1\hams-platform-integrated\appointment-scheduling-service)
+2026-05-29 09:52:15 [main] INFO  c.c.h.a.AppointmentSchedulingModuleApplication - No active profile set, falling back to 1 default profile: "default"
+2026-05-29 09:52:18 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-29 09:52:18 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 339 ms. Found 1 JPA repository interface.
+2026-05-29 09:52:19 [main] INFO  o.s.cloud.context.scope.GenericScope - BeanFactory id=24ee37c1-b453-3d29-a5fc-422a930864cc
+2026-05-29 09:52:20 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). The currently created BeanPostProcessor [lbRestClientPostProcessor] is declared through a non-static factory method on that class; consider declaring it as static instead.
+2026-05-29 09:52:20 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'deferringLoadBalancerInterceptor' of type [org.springframework.cloud.client.loadbalancer.DeferringLoadBalancerInterceptor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-05-29 09:52:21 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 9091 (http)
+2026-05-29 09:52:21 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-05-29 09:52:21 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.16]
+2026-05-29 09:52:21 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-05-29 09:52:21 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 5773 ms
+2026-05-29 09:52:22 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-05-29 09:52:23 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.3.1.Final
+2026-05-29 09:52:23 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-05-29 09:52:23 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-29 09:52:23 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-05-29 09:52:24 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@3b780b5c
+2026-05-29 09:52:24 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-05-29 09:52:27 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-29 09:52:27 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-29 09:52:31 [main] INFO  o.s.c.o.FeignClientFactoryBean - For 'doctor-schedule-service' URL not provided. Will try picking an instance via load-balancing.
+2026-05-29 09:52:31 [main] INFO  o.s.c.o.FeignClientFactoryBean - For 'notification-service' URL not provided. Will try picking an instance via load-balancing.
+2026-05-29 09:52:35 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 7 endpoint(s) beneath base path '/actuator'
+2026-05-29 09:52:35 [main] INFO  o.s.s.web.DefaultSecurityFilterChain - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@3a571d3e, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@4d00b076, org.springframework.security.web.context.SecurityContextHolderFilter@2dacaa7f, org.springframework.security.web.header.HeaderWriterFilter@1c6ab85, org.springframework.web.filter.CorsFilter@66f62b8c, com.cts.hams.security.HeaderAuthFilter@1bdafb01, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@4bb747c1, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@5739b804, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@3db84bfa, org.springframework.security.web.session.SessionManagementFilter@200ef05b, org.springframework.security.web.access.ExceptionTranslationFilter@7c4a7770, org.springframework.security.web.access.intercept.AuthorizationFilter@265ef3d0]
+2026-05-29 09:52:37 [main] INFO  o.s.c.n.e.c.DiscoveryClientOptionalArgsConfiguration - Eureka HTTP Client uses RestTemplate.
+2026-05-29 09:52:37 [main] WARN  o.s.c.l.c.LoadBalancerCacheAutoConfiguration$LoadBalancerCaffeineWarnLogger - Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-05-29 09:52:38 [main] INFO  o.s.c.n.eureka.InstanceInfoFactory - Setting initial instance status as: STARTING
+2026-05-29 09:52:38 [main] INFO  c.netflix.discovery.DiscoveryClient - Initializing Eureka in region us-east-1
+2026-05-29 09:52:38 [main] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-05-29 09:52:38 [main] INFO  c.netflix.discovery.DiscoveryClient - Disable delta property : false
+2026-05-29 09:52:38 [main] INFO  c.netflix.discovery.DiscoveryClient - Single vip registry refresh property : null
+2026-05-29 09:52:38 [main] INFO  c.netflix.discovery.DiscoveryClient - Force full registry fetch : false
+2026-05-29 09:52:38 [main] INFO  c.netflix.discovery.DiscoveryClient - Application is null : false
+2026-05-29 09:52:38 [main] INFO  c.netflix.discovery.DiscoveryClient - Registered Applications size is zero : true
+2026-05-29 09:52:38 [main] INFO  c.netflix.discovery.DiscoveryClient - Application version is -1: true
+2026-05-29 09:52:38 [main] INFO  c.netflix.discovery.DiscoveryClient - Getting all instance registry info from the eureka server
+2026-05-29 09:52:40 [main] INFO  c.netflix.discovery.DiscoveryClient - The response status is 200
+2026-05-29 09:52:40 [main] INFO  c.netflix.discovery.DiscoveryClient - Starting heartbeat executor: renew interval is: 30
+2026-05-29 09:52:40 [main] INFO  c.n.discovery.InstanceInfoReplicator - InstanceInfoReplicator onDemand update allowed rate per min is 4
+2026-05-29 09:52:40 [main] INFO  c.netflix.discovery.DiscoveryClient - Discovery Client initialized at timestamp 1780028560547 with initial instances count: 0
+2026-05-29 09:52:40 [main] INFO  o.s.c.n.e.s.EurekaServiceRegistry - Registering application APPOINTMENT-SERVICE with eureka with status UP
+2026-05-29 09:52:40 [main] INFO  c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1780028560564, current=UP, previous=STARTING]
+2026-05-29 09:52:40 [DiscoveryClient-InstanceInfoReplicator-0] INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_APPOINTMENT-SERVICE/LTIN665711.cts.com:appointment-service:9091: registering service...
+2026-05-29 09:52:40 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 9091 (http) with context path ''
+2026-05-29 09:52:40 [main] INFO  o.s.c.n.e.s.EurekaAutoServiceRegistration - Updating port to 9091
+2026-05-29 09:52:40 [main] INFO  c.c.h.a.AppointmentSchedulingModuleApplication - Started AppointmentSchedulingModuleApplication in 26.025 seconds (process running for 26.784)
+2026-05-29 09:52:41 [DiscoveryClient-InstanceInfoReplicator-0] INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_APPOINTMENT-SERVICE/LTIN665711.cts.com:appointment-service:9091 - registration status: 204
+2026-05-29 09:53:10 [DiscoveryClient-CacheRefreshExecutor-0] INFO  c.netflix.discovery.DiscoveryClient - Disable delta property : false
+2026-05-29 09:53:10 [DiscoveryClient-CacheRefreshExecutor-0] INFO  c.netflix.discovery.DiscoveryClient - Single vip registry refresh property : null
+2026-05-29 09:53:10 [DiscoveryClient-CacheRefreshExecutor-0] INFO  c.netflix.discovery.DiscoveryClient - Force full registry fetch : false
+2026-05-29 09:53:10 [DiscoveryClient-CacheRefreshExecutor-0] INFO  c.netflix.discovery.DiscoveryClient - Application is null : false
+2026-05-29 09:53:10 [DiscoveryClient-CacheRefreshExecutor-0] INFO  c.netflix.discovery.DiscoveryClient - Registered Applications size is zero : true
+2026-05-29 09:53:10 [DiscoveryClient-CacheRefreshExecutor-0] INFO  c.netflix.discovery.DiscoveryClient - Application version is -1: false
+2026-05-29 09:53:10 [DiscoveryClient-CacheRefreshExecutor-0] INFO  c.netflix.discovery.DiscoveryClient - Getting all instance registry info from the eureka server
+2026-05-29 09:53:10 [DiscoveryClient-CacheRefreshExecutor-0] INFO  c.netflix.discovery.DiscoveryClient - The response status is 200
+2026-05-29 09:57:38 [AsyncResolver-bootstrap-executor-0] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-05-29 10:04:49 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=5m54s919ms866µs300ns).
+2026-05-29 10:05:05 [DiscoveryClient-HeartbeatExecutor-0] INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_APPOINTMENT-SERVICE/LTIN665711.cts.com:appointment-service:9091 - Re-registering apps/APPOINTMENT-SERVICE
+2026-05-29 10:05:05 [DiscoveryClient-HeartbeatExecutor-0] INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_APPOINTMENT-SERVICE/LTIN665711.cts.com:appointment-service:9091: registering service...
+2026-05-29 10:05:05 [DiscoveryClient-HeartbeatExecutor-0] INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_APPOINTMENT-SERVICE/LTIN665711.cts.com:appointment-service:9091 - registration status: 204
+2026-05-29 10:08:03 [http-nio-9091-exec-3] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-29 10:08:03 [http-nio-9091-exec-3] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-05-29 10:08:03 [http-nio-9091-exec-3] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 24 ms
+2026-05-29 10:08:03 [AsyncResolver-bootstrap-executor-0] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-05-29 10:08:03 [http-nio-9091-exec-3] WARN  o.s.w.s.h.HandlerMappingIntrospector - Cache miss for REQUEST dispatch to '/api/appointments/doctor/2' (previous null). Performing CorsConfiguration lookup. This is logged once only at WARN level, and every time at TRACE.
+2026-05-29 10:08:03 [http-nio-9091-exec-3] WARN  o.s.w.s.h.HandlerMappingIntrospector - Cache miss for REQUEST dispatch to '/api/appointments/doctor/2' (previous null). Performing MatchableHandlerMapping lookup. This is logged once only at WARN level, and every time at TRACE.

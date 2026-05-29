@@ -1,0 +1,94 @@
+server:
+  port: 8083
+
+spring:
+  application:
+    name: hams-gateway
+  cloud:
+    gateway:
+      discovery:
+        locator:
+          enabled: false
+      routes:
+        - id: hams-auth
+          uri: lb://hams-auth
+          predicates:
+            - Path=/auth/**
+
+        - id: hams-medical-history
+          uri: lb://hams-medical
+          predicates:
+            - Path=/api/medical-history/**
+
+        - id: hams-medical-documents
+          uri: lb://hams-medical
+          predicates:
+            - Path=/api/documents/**
+
+        - id: appointment-service
+          uri: lb://appointment-service
+          predicates:
+            - Path=/api/appointments/**
+
+        - id: doctor-schedule-service
+          uri: lb://doctor-schedule-service
+          predicates:
+            - Path=/api/slots/**
+
+        - id: notification-service
+          uri: lb://notification-service
+          predicates:
+            - Path=/api/notifications/**
+
+        - id: profile-patient
+          uri: lb://profile-management-service
+          predicates:
+            - Path=/api/patient-profiles/**
+
+        - id: profile-doctor
+          uri: lb://profile-management-service
+          predicates:
+            - Path=/api/doctor-profiles/**
+
+        - id: profile-specialisation
+          uri: lb://profile-management-service
+          predicates:
+            - Path=/api/specialisations/**
+
+# JWT (must match hams-auth exactly)
+jwt:
+  secret: aGFtc1NlY3JldEtleUZvckpXVEF1dGhlbnRpY2F0aW9uSGFtczIwMjQ=
+
+# Eureka client — production defaults (IP-based for real multi-host deployments)
+# Eureka — externalized; override via env vars in production
+eureka:
+  client:
+    service-url:
+      defaultZone: ${EUREKA_URL:http://localhost:8761/eureka/}
+  instance:
+    prefer-ip-address: ${EUREKA_PREFER_IP:false}
+    hostname: ${EUREKA_HOSTNAME:localhost}
+
+# Swagger aggregated UI at gateway
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+    urls:
+      - name: hams-auth
+        url: /v3/api-docs/hams-auth
+      - name: hams-medical
+        url: /v3/api-docs/hams-medical
+      - name: appointment-service
+        url: /v3/api-docs/appointment-service
+      - name: doctor-schedule-service
+        url: /v3/api-docs/doctor-schedule-service
+      - name: notification-service
+        url: /v3/api-docs/notification-service
+      - name: profile-management-service
+        url: /v3/api-docs/profile-management-service
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info

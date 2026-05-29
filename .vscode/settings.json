@@ -1,0 +1,14 @@
+{
+  "typescript.tsdk": "hams-frontend/node_modules/typescript/lib",
+  "typescript.enablePromptUseWorkspaceTsdk": true,
+
+  "typescript.preferences.includePackageJsonAutoImports": "on",
+
+  "typescript.tsserver.experimental.enableProjectDiagnostics": false,
+
+  "editor.formatOnSave": true,
+
+  "files.associations": {
+    "*.ts": "typescript"
+  }
+}
